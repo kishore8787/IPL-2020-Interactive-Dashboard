@@ -1,16 +1,36 @@
-# IPL 2020 Interactive Dashboard
+# 🏏 IPL 2020 Interactive Dashboard  
 
-An elegant and interactive dashboard showcasing team and player performances from the IPL 2020 season, built using **R Shiny**, **Plotly**, and **dplyr**.
-
-### Key Features
-- Total runs and wicket stats
-- Team-wise performance charts
--  Top 10 batsmen and bowlers
--  Dynamic line, pie, and histogram plots
--  Player-specific stats with real-time input
-
-Designed for analysts, enthusiasts, and fans to explore match-level data visually and interactively.
+A sleek, data-driven dashboard visualizing **team** and **player performance** from the **IPL 2020 season** — built with **R Shiny**, **Plotly**, and **dplyr** for real-time, interactive insights.  
 
 ---
-🔗 Hosted under the [MIT License](LICENSE)
 
+### ✨ Highlights  
+- 📊 Dynamic charts — Line, Pie, and Histogram views  
+- 🏆 Top 10 batsmen & bowlers leaderboard  
+- 🧩 Team-wise and player-wise performance analytics  
+- ⚡ Real-time filtering and search  
+- 🎯 Clean, intuitive UI for quick exploration  
+
+---
+
+### 💡 Built For  
+Cricket enthusiasts, data analysts, and fans who love exploring match insights visually — from power plays to wicket patterns.  
+
+---
+
+### 🧠 Tech Stack  
+- **R Shiny** – Interactive web app framework  
+- **Plotly** – Interactive and responsive charts  
+- **dplyr** – Efficient data wrangling and manipulation  
+
+---
+
+### 🚀 Future Additions  
+- 🕹️ Compare player stats across multiple seasons  
+- 📅 Match timeline and heatmaps  
+- 💬 Live data integration for ongoing IPL seasons  
+
+---
+
+🔗 **License:** [MIT License](LICENSE)  
+👨‍💻 **Developed by Jas**
